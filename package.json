@@ -20,8 +20,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsx src/index.ts",
+    "build": "node init && tsup",
+    "dev": "node init && tsx src/index.ts",
     "prepublishOnly": "pnpm build",
     "clean": "rm -rf dist",
     "typecheck": "tsc --noEmit",
