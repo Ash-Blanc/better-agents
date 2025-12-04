@@ -1,6 +1,6 @@
 {
   "name": "@langwatch/better-agents",
-  "version": "0.1.18",
+  "version": "0.1.19",
   "description": "CLI for kicking off production-ready agent projects with LangWatch best practices",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,8 +20,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsx src/index.ts",
+    "build": "node init && tsup",
+    "dev": "node init && tsx src/index.ts",
     "prepublishOnly": "pnpm build",
     "clean": "rm -rf dist",
     "typecheck": "tsc --noEmit",
